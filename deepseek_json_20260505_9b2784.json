@@ -1,0 +1,12 @@
+{
+  "name": "photo-portal-vercel",
+  "version": "1.0.0",
+  "description": "Photo Portal with ImgBB Cloud Storage",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "form-data": "^4.0.0",
+    "node-fetch": "^2.7.0"
+  }
+}
